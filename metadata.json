@@ -1,0 +1,6 @@
+{
+  "name": "EcoBot - Sustentabilidade e Tecnologia",
+  "description": "Um assistente inteligente voltado para sustentabilidade e inovação tecnológica. Oferece dicas diárias sustentáveis, testes interativos, controle de impacto ecológico e informações qualificadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
